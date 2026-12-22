@@ -1,6 +1,6 @@
 bot:
   abi_migration_branches:
-  - 0.14.x
+    - 0.14.x
   automerge: true
 build_platform:
   linux_ppc64le: linux_64
