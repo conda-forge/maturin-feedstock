@@ -3,7 +3,7 @@
 schema_version: 1
 
 context:
-  version: "1.17.2"
+  version: "1.17.3"
 
 package:
   name: maturin
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/maturin/maturin-${{ version }}.tar.gz
-  sha256: "3e030a65c5c9f57e4fb4651baafb032087a353c899a13c821a17a650fda4417b"
+  sha256: "0c3eb43b2bdabbb9b2038730b7c0a6ceb1f476c396a9321aa96efa5e41067669"
 
 build:
   number: 0
